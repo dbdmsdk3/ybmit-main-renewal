@@ -1,0 +1,953 @@
+/*-----------------------------------------------------------------
+   헤더
+------------------------------------------------------------------*/
+#header{}
+#header.open .side_menu{left:0}
+.header_wrap{position:fixed;top:0;left:0;width:100%;height:5.5rem;z-index:500;border-bottom:1px solid #EFF0F3;z-index:99; background: #fff; }
+.header_wrap.nav_trans { background:transparent; border-bottom:1px solid rgba(255,255,255,0.1); }
+.header_wrap.nav_trans h1 a { background-image:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/logo_wh.png); }
+.header_wrap.nav_wh { background: #fff; }
+.header_wrap h1{position:absolute;top:0;left:1.5rem;width:9.5rem;height:5.5rem}
+.header_wrap h1 a{display:block;width:100%;height:100%; background-image:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/logo.png);background-repeat:no-repeat;background-position:0 center;background-size:7.5rem auto; text-indent:-9999px;}
+.header_wrap .page_title{font-size:2rem; line-height:5.6rem;text-align:center;color:#333;font-weight:600; letter-spacing:-0.06rem; padding:0 5rem;white-space:nowrap;text-overflow:ellipsis; }
+.header_wrap.nav_trans .page_title { color: #fff; }
+.android .header_wrap .page_title{font-weight:600}
+.header_wrap .btn_all_menu{position:absolute;top:50%;right:1.5rem;display:block;width:2.4rem;height:1.8rem;margin-top:-0.9rem;z-index:10;}
+.header_wrap.nav_wh .btn_all_menu > span {background:#222;}
+.header_wrap .btn_all_menu > span{position:absolute;left:0;width:100%;height:1px;display:block;background:#fff;}
+.header_wrap .btn_all_menu > span:nth-child(1){top:0}
+.header_wrap .btn_all_menu > span:nth-child(2){top:0.8rem; left:0.8rem; width:1.6rem;}
+.header_wrap .btn_all_menu > span:nth-child(3){top:1.6rem}
+
+/*-----------------------------------------------------------------
+   푸터
+------------------------------------------------------------------*/
+#footer{padding:2rem 1rem 2rem 1rem;text-align:center; border-top:1px solid #E4E5E6; }
+#footer .copy{margin-top:0.9rem;font-size:1.1rem;line-height:1.8rem;color:#aaa}
+#footer .copy_2{margin-top:0.6rem;font-size:1.1rem;line-height:1.8rem;color:#aaa; text-align: left; padding-left: 0.9rem; }
+.footer_menu { font-size: 0; }
+.footer_menu > li { display: inline; }
+.footer_menu > li > a{ display: inline-block; height: 2.6rem;font-size: 1.4rem; line-height: 2.6rem; color: #777; text-align: center; margin: 0 0.5rem; }
+.footer_menu > li > a:after { content: ''; display: inline-block; width: 0.3rem; height: 0.3rem; background: #ccc; margin-left: 1.1rem; margin-top: -0.5rem; vertical-align: middle; border-radius: 100%; }
+.footer_menu > li:last-child > a:after { display: none; }
+.footer_global{margin-top:1.3rem;font-size:0;}
+.footer_global > li{display:inline;}
+.footer_global > li > a{position:relative;display:inline-block;font-size:1.2rem;line-height:1.8rem;padding:0 0.7rem;color:#777}
+.footer_global > li > a:after{content:'';display:block;position:absolute;top:50%;left:0;width:1px;height:1rem;margin-top:-0.5rem;background:#ccc}
+.footer_global > li:first-child > a{padding-left:0;}
+.footer_global > li:first-child > a:after{display:none;}
+.footer_global > li:last-child > a{padding-right:0;}
+.footer_global a span.more { display: inline-block; background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_next.png) left top no-repeat; width:0.5rem; height:0.9rem; transform: rotate(90deg); background-size:0.5rem auto; margin: 0.3rem 0 0 0.3rem; }
+.footer_global a span.close { display: inline-block; background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_next.png) left top no-repeat; width:0.5rem; height:0.9rem; transform: rotate(270deg); background-size:0.5rem auto; margin: 0.3rem 0 0 0.3rem; }
+
+.footer_global .more_info { margin: 5px 0 0 0; padding: 1rem; border: 1px solid #ddd; font-size: 1.2rem; text-align: left; background: #fff; }
+.footer_global .more_info table th,.footer_global .more_info table td { padding-bottom: 0.5rem;  font-size: 1.2rem; }
+.footer_global .more_info table th { font-weight: normal; text-align: left; width: 9.5rem; color: #616974; }
+
+
+/*-----------------------------------------------------------------
+   네비게이션
+------------------------------------------------------------------*/
+.side_menu{position:fixed;top:0;left:100%;width:100%;height:100%;z-index:1000;overflow-y:auto;background:#f0f0f0;transition:left 0.45s 0.1s cubic-bezier(0.785, 0.135, 0.150, 0.860);}
+.side_top {position:relative; padding:0 2rem; height:5.5rem; line-height:5.5rem; background:#fff}
+.side_top .info_user { display:inline-block; vertical-align: middle; margin-right: 1rem; letter-spacing: -1px; font-size: 1.6rem; color: #868D97; }
+.side_top .btn_side_close{position:absolute;top:50%;right:15px;display:block;width:3rem;height:3rem;margin-top:-1.5rem}
+.side_top .btn_side_close:before{content:'';display:block;width:1px;height:100%;position:absolute;top:0;left:50%;margin-left:-1px;background:#222;border-radius:2px;transform: rotate(45deg);}
+.side_top .btn_side_close:after{content:'';display:block;width:1px;height:100%;position:absolute;top:0;left:50%;margin-left:-1px;background:#222;border-radius:2px;transform: rotate(-45deg);}
+
+.side_content > div{display:none}
+.side_content .all_service li { border-bottom: 1px solid #EFF0F3}
+.side_content .all_service li:last-child { border-bottom: none }
+.side_content .all_service li a { display: block; position: relative; width:100%; font-size: 1.6rem; line-height: 5rem; height: 5rem; padding-left: 4rem; font-weight: 500; box-sizing: border-box; }
+.side_content .all_service li.menu_01 a { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_all1.png) no-repeat left center; background-size: 2rem auto; }
+.side_content .all_service li.menu_02 a { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_all2.png) no-repeat left center; background-size: 2rem auto; }
+.side_content .all_service li.menu_03 a { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_all3.png) no-repeat left center; background-size: 2rem auto; }
+.side_content .all_service li.menu_04 a { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_all9.png) no-repeat left center; background-size: 2rem auto; }
+.side_content .all_service li.menu_05 a { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_all4.png) no-repeat left center; background-size: 2.2rem auto; }
+.side_content .all_service li.menu_06 a { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_all5.png) no-repeat left center; background-size: 2.2rem auto; }
+.side_content .all_service li.menu_07 a { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_all6.png) no-repeat left center; background-size: 2rem auto; }
+.side_content .all_service li.menu_08 a { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_all7.png) no-repeat left center; background-size: 1.82rem auto; }
+.side_content .all_service li.menu_09 a { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_all8.png) no-repeat left center; background-size: 2.1rem auto; }
+.side_content .all_service li.menu_10 a { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_all8.png) no-repeat left center; background-size: 2.1rem auto; }
+.side_content .all_service li > .snb { margin-bottom: 1.5rem; }
+.side_content .all_service li > .snb > li { border-bottom: none }
+.side_content .all_service li > .snb > li > a { position: relative; line-height: 3rem; height: 3rem; font-size: 1.5rem; padding-left: 5rem; background: none; box-sizing: border-box; color:#444;}
+.side_content .all_service li > .snb > li > a:before { content:''; display:block; position:absolute;top:50%; left:4rem ;width:3px;height:3px;margin-top:-2px;background:#C3C3C3; border-radius:100%;}
+
+.side_customer { background: #868D97; padding: 2rem; }
+.side_customer h3 { margin-botto	m: 0.6rem; }
+.side_customer h3 > span { display:inline-block; background: #727A85; padding: 0.6rem 1rem; color:#fff; font-size: 1.3rem; font-weight: 500; }
+.side_customer dl { color: #fff; display: block; line-height: 3.2rem; height: 3.2rem; }
+.side_customer dl dt,.side_customer dl dd { display: inline-block}
+.side_customer dl dt { font-size: 1.2rem; letter-spacing: -1px; color: #EFF0F3; }
+.side_customer dl dd { font-size: 500; font-size: 1.6rem; margin-left: 1.5rem; display: inline-block}
+
+.customer__btn {background-color: #ffffff;border: 1px solid #0092e5;color: #0092e5;padding: 0 8px;height: 32px;line-height: 32px;border-radius: 0px;font-weight: 600;font-size: 12.5px !important;box-sizing: border-box;transition: all .15s ease;text-align: center; }
+.customer__btn:hover { background-color: #0092E5; color:#fff }
+
+
+/*-----------------------------------------------------------------
+   메인
+------------------------------------------------------------------*/
+.main { background: #fff; }
+.main .box_bg { height: 32rem; }
+.main .box_bg:after { background-image:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/cospro_bg.jpg); }
+.main_event { background: #fff; }
+
+.main_exam { padding: 1.5rem 1.5rem 0 1.5rem; margin-top: -25.8rem; width:100%; box-sizing: border-box; }
+.main_exam ul li { width: 50%; float: left; padding: 0 0.6rem 1.2rem 0; box-sizing: border-box; }
+.main_exam ul li:nth-child(2n) { padding: 0 0 1.2rem 0.6rem; }
+.main_exam .box_bs .btn_tbl > a { font-size: 1.4rem; letter-spacing: -0.1rem; }
+.main_exam .box_bs .btn_tbl > a:first-child { border-right: 1px solid rgba(0,0,0,0.07);}
+.main_exam .box_bs .btn_tbl .size_lg { height: 4.5rem; line-height: 4.5rem; }
+.main_exam .box_bs { box-sizing: border-box}
+.main_exam .box_bs.mos .logo { background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/logo_mos_bk.png) center center no-repeat; background-size: 8.5rem auto; height: 3.6rem; }
+.main_exam .box_bs.data .logo { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/logo_data_bk.png) center center no-repeat; background-size: 8.5rem auto; height: 3.6rem; }
+.main_exam .box_bs.cos .logo { background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/logo_cos_bk.png) center center no-repeat; background-size: 8.5rem auto; height: 3.6rem; }
+.main_exam .box_bs.cospro .logo { background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/logo_cospro_bk.png) center center no-repeat; background-size: 7.3rem auto; height: 3.6rem; }
+.main_exam .box_bs.mos .btn_tbl > .btn_fill { background: #FF761E; }
+.main_exam .box_bs.data .btn_tbl > .btn_fill { background: #5759a9; }
+.main_exam .box_bs.cos .btn_tbl > .btn_fill { background: #0092E5; }
+.main_exam .box_bs.cospro .btn_tbl > .btn_fill { background: #0065B8; }
+
+.direct_mn { padding: 0 2rem;}
+
+/*  이벤트 배너 : swiper plugin */
+.main_visual { padding: 0.5rem 0 3rem 0;  height: 205px; }
+.main_visual .swiper-slide {}
+.main_visual .swiper-slide .th_img { overflow: hidden; margin: 1.5rem; height: auto; border-radius: 10px; }
+.main_visual .swiper-slide .th_img img{ width:100%; }
+
+.main_notice { border-top: 1rem solid #EFF0F3}
+.main_notice p { padding: 0 1.5rem; }
+.main_notice p > a { display: block; width: 100%; font-size: 1.5rem; color: #333; padding: 1.8rem 0; letter-spacing: -0.08rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.main_notice p > a:before { content:''; display: inline-block; vertical-align:middle; margin: -0.3rem 1rem 0 0; width: 1.5rem; height: 2.1rem; background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_noti.png) left center no-repeat;  background-size: 1.5rem auto ; }
+
+/*-----------------------------------------------------------------
+   셀 박스 
+------------------------------------------------------------------*/
+.default_cell { margin-top: 1rem; background:#fff; padding: 1.5rem; min-height: 4rem; }
+.default_cell.side_inner { padding: 1.5rem 2rem; }
+
+.section_cell { margin-top: 2rem; position: relative; clear:both; }
+.section_cell:first-child { margin-top: 7.5rem; }
+.section_cell h3 { padding: 0 0 1rem 1.5rem; font-size: 1.5rem; letter-spacing: -0.05rem; font-weight:600; }
+.section_cell h3 > span { font-size: 1.2rem; }
+.section_cell_inner { padding: 1rem 1.5rem; background:#fff; }
+.section_cell_inner > .title_in { font-weight: 600; padding-top: 1rem; margin-bottom: 0; }
+.section_cell_inner + .section_cell_inner { margin-top: 1rem; }
+
+.space_cell { padding:1.5rem; background:#fff; }
+.space_cell_trans { padding:1.5rem; background:transparent;}
+.space_cell_bg { padding:1.5rem; background:#EFF0F3; }
+.space_cell_bg > p { line-height: 2.6rem; }
+
+.event_cell { background:#fff; border-top: 1rem solid #EFF0F3; }
+.event_cell .pic img { width: 100%; }
+.event_cell .info { background: #fff; padding:1.5rem }
+.event_cell .info dt { font-weight: 500; font-size: 1.6rem; padding-bottom: 1rem; }
+.event_cell .info dd { color: #868D97; font-size: 1.3rem; }
+.event_cell .info dd > span{ display: inline-block; margin-right: 0.5rem; color: #868D97;  border-radius:30px; -webkit-border-radius: 30px; -moz-border-radius: 30px; border:1px solid #D2D4D8; font-size: 1.1rem; padding: 0 0.5rem; }
+
+.event_cell .pic { position: relative; }
+.event_cell .pic .ing { position:absolute; top:0; right:0; background:#fd7b28; color:#fff; padding:0.6rem 0; width:5rem; text-align:center; font-size:1.4rem;}
+.event_cell .pic .fin { position:absolute; top:0; right:0; background:#717883; color:#abb0b7; padding:0.6rem 0; width:5rem; text-align:center; font-size:1.4rem;}
+
+.notice_cell { background:#fff; padding: 0 1.5rem; position: relative; border-top: 1rem solid #EFF0F3; }
+.notice_cell li { border-bottom: 1px solid #EFF0F3; }
+.notice_cell li:last-child { border: none; }
+.notice_cell li > a .list { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_next.png) right center no-repeat; background-size: 6px auto; }
+.notice_cell .list { display:table; padding: 1rem 0; min-height: 6.5rem; box-sizing: border-box; }  
+.notice_cell .list .wrap_bl { display:table-cell; width:10%; vertical-align: middle; }
+.notice_cell .list .title { display:table-cell; width:90%; font-weight: 500; line-height: 1.5; vertical-align: middle; font-size: 1.6rem; width: calc( 100% - 1rem ); }
+.notice_cell .list .date { display: block; font-size: 1.1rem; color: #868D97; font-weight: normal; }
+.notice_cell .view { padding: 2rem 0; font-size:1.3rem; line-height: 2.4rem; color:#666; border-top: 1px solid #EFF0F3;}
+.notice_cell table{width:100%; table-layout: fixed;}
+.notice_cell table td{border-bottom:1px solid #d9d9d9; vertical-align:middle; padding: 0.2rem }
+.notice_cell table th{ border-bottom:1px solid #d9d9d9; vertical-align:middle; background:#eff0f3; color:#454545; padding: 0.2rem}
+
+.sub_title_cell { padding:0 1.5rem; height: 4.5rem; background:#fff; box-sizing: border-box; }
+.detail .noti { font-size: 1.2rem; color: #868D97; padding: 1rem 0; }
+
+
+/*-----------------------------------------------------------------
+   타이틀 
+------------------------------------------------------------------*/
+/* 서브 2뎁스 타이틀 */
+.dep2_title { font-size: 1.6rem; position: relative; display: inline-block; height: 4.7rem; line-height: 4.7rem; font-weight: 600; letter-spacing: -0.1rem; color: #444; }
+.dep2_title:before { content:''; position: absolute; bottom:0.1rem; display: block; width: 100%; height: 0.4rem; vertical-align: middle; background: #FD7B28; }
+.dep2_title + .select_data { display: inline-block; width: auto; position: absolute; right:1.5rem; top:0.8rem }
+.dep2_title + .select_data select { height: 3rem; line-height: 2.6rem; border-radius:3rem; padding: 0 3.5rem 0 1rem;  color:#616974; font-weight: bold; font-size: 1.3rem; background-image: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/select_arrow2.png); background-position: 90% center; background-repeat: no-repeat; background-size:1.8rem auto;}
+.title_in { font-size: 1.6rem; line-height: 2.4rem; padding: 0.3rem 0 0.6rem 0; margin-bottom: 2rem; font-weight: 600; border-bottom:1px solid #D2D4D8; }
+
+
+/* 완료 타이틀 */
+.fin_msg { text-align: center; padding: 4rem 0; }
+.fin_msg > h4 { font-size: 2.2rem; letter-spacing: -0.15rem;}
+.fin_msg > h4:before { content: ''; display: block; background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_fin.png) no-repeat center top; background-size: 7.5rem auto; height: 8rem;}
+.fin_msg > p { font-size: 1.2rem; color:#868D97; padding-top: 1rem; }
+ 
+
+/*-----------------------------------------------------------------
+   리스트
+------------------------------------------------------------------*/
+.list_data dl { display:table; width:100%; min-height :3rem; padding-bottom:0.4rem }
+.list_data dl dt { position:relative; display:table-cell; width:8.5rem; color:#616974; font-size:1.3rem; vertical-align: top; }
+.list_data dl dd {display:table-cell; width:auto; font-size:1.4rem; vertical-align: top; }
+
+.list_noti > li { position: relative; color: #616974; font-size: 1.2rem; padding-left: 1.2rem; padding-bottom:0.2rem; line-height:2.1rem }
+.list_noti > li:before { content:''; position: absolute; left: 0.3rem; top: 0.95rem; display: inline-block; width: 2px; height: 2px; background: #868D97; vertical-align: middle;}
+
+.nofity { position:relative; padding-left: 2.5rem; font-size: 1.2rem; color: #616974; margin:1.5rem 0; letter-spacing: -0.05rem; }
+.nofity:before { content:''; display: inline-block; position: absolute; top: 0; left: 0; width:1.8rem; height:1.8rem; vertical-align: middle; background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/bl_notify.png) left center no-repeat; background-size: 1.8rem auto; }
+
+.ol_list > li { position: relative; padding-bottom: 0.8rem; color: #666; font-size: 1.2rem; padding-left: 2rem; padding-bottom:0.2rem; line-height:2.1rem; letter-spacing: -0.08rem; }
+.ol_list > li:before { content:''; position: absolute; left: 0; top: 0.3rem; display: inline-block; width: 1.5rem; height: 1.5rem; line-height: 1.5rem; font-size: 1.1rem; border-radius: 100%; text-align:center; background: #f0f0f0; color: #222; vertical-align: middle; }
+.ol_list > li:nth-child(1):before { content:'1'; }
+.ol_list > li:nth-child(2):before { content:'2'; }
+.ol_list > li:nth-child(3):before { content:'3'; }
+.ol_list > li:nth-child(4):before { content:'4'; }
+.ol_list > li:nth-child(5):before { content:'5'; }
+.ol_list > li:nth-child(6):before { content:'6'; }
+.ol_list > li:nth-child(7):before { content:'7'; }
+.ol_list > li:nth-child(8):before { content:'8'; }
+.ol_list > li:nth-child(9):before { content:'9'; }
+.ol_list > li:nth-child(10):before { content:'10'; }
+.ol_list > li:nth-child(11):before { content:'11'; }
+.ol_list > li:nth-child(12):before { content:'12'; }
+.ol_list > li:nth-child(13):before { content:'13'; }
+
+/*-----------------------------------------------------------------
+   아이콘 메뉴 
+------------------------------------------------------------------*/
+.icon_mn { display: table; table-layout: fixed; width: 100%; box-sizing: border-box; }
+.icon_mn li { display: table-cell; text-align: center; width:25%; }
+.icon_mn li:nth-child(1) a:before{ content:''; display: block; text-align: center; width:100%; height:5rem; background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/m_ic_n1.png) center center no-repeat; background-size: 3.3rem auto; }
+.icon_mn li:nth-child(2) a:before{ content:''; display: block; text-align: center; width:100%; height:5rem; background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/m_ic_n2.png) center 50% no-repeat; background-size: 3.3rem auto; }
+.icon_mn li:nth-child(3) a:before{ content:''; display: block; text-align: center; width:100%; height:5rem; background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/m_ic_n3.png) center center no-repeat; background-size: 3.5rem auto; }
+.icon_mn li:nth-child(3) a:before{ content:''; display: block; text-align: center; width:100%; height:5rem; background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/m_ic_n4.png) center center no-repeat; background-size: 3.5rem auto; }
+.icon_mn li a { display: inline-block; width:100%; box-sizing: border-box; padding: 0; color: #616974; font-size: 1.4rem; } 
+ 
+/*-----------------------------------------------------------------
+   시험접수 
+------------------------------------------------------------------*/
+/* 시험 선택 리스트 */
+.exam_select_list { background: #fff; }
+.exam_select_list > li{position:relative;display:table;width:100%;height:5rem;}
+.exam_select_list > li > a{display:table-cell;width:100%;height:100%;padding:1.2rem 0;background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_next.png) right center no-repeat;background-size:6px auto;-webkit-tap-highlight-color: rgba(0, 0, 0, 0.1);border-top:1px solid #EFF0F3;vertical-align:middle}
+.exam_select_list > li:first-child > a{border-top:none}
+.exam_select_list > li > a > span{display:inline-block;line-height:1}
+.exam_select_list .title{font-size:1.4rem; width:8.5rem; color:#616974; margin-top: 0.2rem; letter-spacing: -0.05rem;}
+.exam_select_list .data { font-size:1.6rem; color:#aaa; margin-top: 0.2rem; }
+.exam_select_list .select .data{ font-size: 1.6rem; font-weight: 500; color: #000; width: 70%; }
+.exam_select_list .select .data em {font-size:1.4rem; line-height:2rem}
+.android .exam_select_list .select .data{font-weight:500}
+
+.exam_select_list .tab_sel { position: relative; border-top:1px solid #EFF0F3; padding:0.8rem 0;}
+.exam_select_list .tab_sel .title { display:inline-block; vertical-align: middle; padding-top: 1rem; }
+.exam_select_list .data_sel { display: inline-block; width: calc( 100% - 8.9rem ); margin-left: 0.3rem; }
+.exam_select_list .data_sel > a { font-size:1.5rem; position: relative; display: inline-block; width:48%; height:4rem; line-height:4rem; text-align: center; color:#616974; border:1px solid #D2D4D8; }
+.exam_select_list .data_sel > a.on { background:#FF761E; border:1px solid #FF761E; color:#fff; }
+
+
+/* 시험 날짜 선택 리스트 */
+.exam_date_select_list{background:#fff;}
+.exam_date_select_list > ul > li{border-top:1px solid #EFF0F3}
+.exam_date_select_list > ul > li:first-child{border-top:none}
+.exam_date_select_list .btn_cell{display:block;line-height:2.2rem;font-size:1.6rem;background:none;-webkit-tap-highlight-color: rgba(0, 0, 0, 0.1);padding:15px 15px;font-weight:500}
+.exam_date_select_list .btn_cell .subject > span { font-size: 1.2rem; }
+.android .exam_date_select_list .date,.android .exam_date_select_list .time{font-weight:500}
+
+
+/* 과목 및 시간 선택 */
+.exam_subject_select_list{background:#fff;}
+.exam_subject_select_list > ul > li{border-top:1px solid #EFF0F3}
+.exam_subject_select_list > ul > li:first-child{border-top:none}
+.exam_subject_select_list > ul > li > a{position:relative; display:block;font-size:1.6rem;line-height:2.4rem;color:#222;font-weight:500;background:none;-webkit-tap-highlight-color: rgba(0, 0, 0, 0.1);padding:1.5rem}
+.exam_subject_select_list .ex_seat { color: #616974; vertical-align: middle; margin-left: 1rem; }
+.android .exam_subject_select_list > ul > li > a{font-weight:500}
+.exam_subject_select_list .center_list { display: table; table-layout: fixed; width:100%; border-collapse: collapse; }
+.exam_subject_select_list .center_list > a:first-child { display: table-cell; width: 75%;}
+.exam_subject_select_list .center_list > a:last-child { display: table-cell; width: 25%;}
+.exam_subject_select_list.select_inner { padding: 1.5rem 1.5rem 0.5rem 1.5rem;}
+.exam_subject_select_list.select_inner ul li { margin-bottom: 1rem; border: none; }
+
+
+/* 결제금액 */
+.total_price {text-align:right; letter-spacing:-0.02rem}
+.total_price li{position:relative; padding: 1.5rem 0; font-size:1.6rem;color:#333; border-bottom:1px solid #EFF0F3; }
+.total_price li:last-child { border-bottom:none; }
+.total_price li em{position:absolute;left:0; top: 24%; font-size:1.4rem;color:#616974;}
+.total_price li em .btn_line { margin: -0.2rem 0 0 1rem }
+.total_price li.total{font-weight:500;}
+.android .total_price li.total{font-weight:500;}
+.total_price li strong{font-size:2rem;}
+.btn_check{margin-top:1rem}
+.btn_check label{color:#777 !important}
+.total_price .price_list { text-align: left; background: #F6F6F6; padding: 1.5rem 1.5rem 1rem 1.5rem; }
+.total_price .price_list > p { padding-bottom: 0.5rem; font-size: 1.4rem; }
+
+/* 결제수단 선택 */
+.payment_cell { display: table; table-layout: fixed; width:100%; border-collapse: collapse; background: #fff; }
+.payment_cell > a:first-child { border-right:1px solid #EFF0F3; }
+.payment_cell > a { font-size:1.6rem; position: relative; display:table-cell; height:5.5rem; line-height:5.5rem; letter-spacing: -1px; text-align: center; font-weight:bold; color:#333; transition:background 0.1s; }
+.payment_cell > a.on { color: #FD7B28; }
+.payment_cell > a.card:before {content:''; display: inline-block; width: 3.5rem; height:2.5rem; margin-right: 0.5rem; vertical-align: middle; background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_card.png) right center no-repeat; background-size: 3rem auto;}
+.payment_cell > a.bank:before {content:''; display: inline-block;  width: 3rem; height:2.5rem; margin-right: 0.5rem; vertical-align: middle; background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_account.png) right center no-repeat; background-size: 3rem auto;}
+.payment_cell > a.card.on:before { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_card_ov.png) right center no-repeat; background-size: 3rem auto; } 
+.payment_cell > a.bank.on:before { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_account_ov.png) right center no-repeat; background-size: 3rem auto; }
+.payment_cell > a.card { text-indent: -3rem; }
+
+/* 취소과목 선택 */
+.cancel_select_list { padding: 1rem 0; }
+.cancel_select_list > h4 { padding-bottom: 1.8rem; font-size: 1.5rem; }
+.cancel_select_list .check { padding-bottom: 1rem; }
+.cancel_select_list .check input[type=checkbox] + label { margin-left: 1rem; }
+
+/* 체크박스 선택 리스트  */
+.list_lec li { position: relative; display: table; width:100%; padding: 1.5rem 0; min-height: 6.2rem; border-bottom: 1px solid #EBEBEB; }
+.list_lec li:last-child { border-bottom: none; }
+.list_lec li .check { display: table-cell; width: 1rem; vertical-align: middle; }
+.list_lec li .check label { float: left; padding-left: 0.5rem; width: 100%; }
+.list_lec li .check .test_stat { position: absolute; top: 2.7rem; left:0; font-size: 1.1rem ; background: #222; width: 2.3rem; height: 2.3rem; line-height: 2.3rem; border-radius: 100%; text-align: center; color: #fff; }
+
+.list_lec li .list_subj { display: table-cell; width: auto; vertical-align: middle; }
+.list_lec li .list_subj > a { display: block; }
+.list_lec li .list_subj .title { font-size: 1.5rem; white-space: normal; word-wrap: normal; word-break: normal; font-weight: 600; padding-bottom: 1rem; }
+.list_lec li .list_subj .list_data dl { min-height: 2rem; }
+.list_lec li .list_subj .list_data dl dd { font-size: 1.3rem; }
+.list_lec li .list_subj .list_data dl dd .time:before { content:''; display: inline-block; width: 1.3rem; height: 1.3rem; vertical-align: middle; margin: -0.3rem 0.6rem 0 0; background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_time.png) left center no-repeat; background-size: 1.3rem auto; }
+.list_lec li .list_subj .seat { position: absolute; right: 0; top: 1.4rem; font-size: 1.2rem; color: #616974; padding: 0.2rem 0.7rem; background: #EFF0F3; border-radius: 4px;}
+.list_lec li .list_subj .seat > strong { margin-left: 0.5rem; color:#FD7B28; }
+.list_lec li .list_subj .stat { position: absolute; right: 0; bottom: 2rem; width: 4.5rem; height: 4.5rem; line-height: 4.4rem; border-radius: 100%; text-align: center; font-size: 1.3rem; font-weight: bold; }
+.list_lec li .list_subj .stat.ing { background: #FD7B28; color: #fff; }
+.list_lec li .list_subj .stat.end { background: #ccc; color: rgba(255,255,255,0.9); }
+
+.list_lec li .price { display: table-cell; width: 8rem; vertical-align: top; text-align: right; color: #000; }
+.list_lec li .price .line { text-decoration: line-through; font-size: 1.3rem; color: #666; margin-bottom: 0.5rem; }
+.list_lec li .price > a { margin-left: 1rem; margin-top: -0.2rem; }
+
+/* 시험차수 선택 */
+.choice_test { padding: 1rem 0; text-align: center; }
+.choice_test > h4 { display: inline-block; margin-right: 1rem; color:#616974; font-size: 1.4rem; }
+.choice_test .radio input[type=radio] + label { font-weight: 600; }
+.choice_test .radio + .radio { margin-left: 1rem}
+
+/* 규정동의 */
+.buy_agree .agree_list_wrap{ /*border-bottom:1px solid #EFF0F3;*/ }
+.buy_agree .all_check{padding:1.2rem 0;border-bottom:1px solid #EFF0F3}
+.buy_agree .agree_list .subject{position:relative;padding:1.2rem 0;}
+.buy_agree .agree_list .subject:after{content:'';position:absolute;top:50%;right:0;display:block;margin-top:-0.5rem;background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_next.png) left top no-repeat; width:0.6rem; height:1.1rem; transform: rotate(90deg); background-size:0.6rem auto;}
+.buy_agree .agree_list.agreeYNShow .subject:after {display:none;}
+.buy_agree .agree_list .subject.open:after{transform: rotate(270deg);}
+.buy_agree .agree_list .subject .check { padding-left: 3rem; }
+.buy_agree .agree_list .subject .check input[type=checkbox] + label { font-size: 1.4rem; }
+.buy_agree .agree_list .agree_data{font-size:1.2rem;line-height:2.2rem;padding:0.9rem 1.5rem;background:#f6f6f6;border-top:1px solid #EFF0F3;border-bottom:1px solid #EFF0F3;color:#555;box-sizing:border-box;max-height:20rem;overflow-y:auto;display:none}
+.buy_agree .agree_list .subject.open + .agree_data{display:block}
+
+.buy_agree + .info{padding:2rem 0 3rem 0;text-align:center;border-top:1px solid #EFF0F3}
+.buy_agree + .info a{font-size:1.3rem;display:block}
+
+.agree_data .m_tit { font-weight: 600; color:#222; font-size: 1.35rem; margin-bottom: 1rem; margin-top: 2.5rem; }
+.agree_data .m_tit:first-child{ margin-top: 0; } 
+.agree_data .s_tit { font-size: 1.3rem; }
+.agree_data p { font-size: 1.1rem; line-height:1.5; }
+.agree_data .list_noti > li { font-size: 1.1rem; }
+.agree_data .ol_list > li { padding-bottom: 1rem; font-size: 1.1rem; padding-left: 2rem; }
+.agree_data .ol_list > li:before { top: 0.1rem; background: #fff; width: 1.6rem; height: 1.6rem; line-height: 1.6rem; margin-right: 0.3rem; }
+.agree_data .view_table th { background: #EFF0F3; font-size: 1.1rem; line-height:1.5; padding:0.5rem 0 }
+.agree_data .view_table td { font-size: 1.1rem; line-height:1.5; }
+
+ /*-----------------------------------------------------------------
+   백그라운드 이미지 컨텐츠 
+------------------------------------------------------------------*/
+.box_bg { position:relative; overflow: hidden; height:30rem; width:100%; z-index:0; }
+.box_bg:after { content: ''; position:absolute; top: 0; left: 0; display: block; width:100%; height:100%; background-size: cover; background-repeat: no-repeat; z-index:0; animation: zoom-in 1000ms cubic-bezier(0.250,0.460,0.450,0.940) both; }
+.box_bg:before { content: ''; display: block; position: absolute; background: rgba(0,0,0,0.4); top: 0; left: 0; width: 100%; height: 100%; transition: opacity 0.3s; z-index:1; }
+
+
+/*-----------------------------------------------------------------
+   소개 페이지 
+------------------------------------------------------------------*/
+
+.int_head { position: absolute; height: 30rem; padding: 14rem 3rem 0 3rem; z-index:9; color:#fff; }
+.int_head h3 { animation: top-bottom 800ms 100ms cubic-bezier(0.250,0.460,0.450,0.940) both; }
+.int_head > p { animation: top-bottom 800ms 300ms cubic-bezier(0.250,0.460,0.450,0.940) both; font-size: 2.3rem; letter-spacing: -0.2rem; font-weight: 100; }
+.int { padding: 3rem 2rem 5rem 2rem; }
+.show { opacity:0;  }
+.int .txt { font-size: 1.4rem; color: #666; }
+.int + .int{ padding: 0 2rem 5rem 2rem; }
+.int .int_title { position: relative; font-size: 1.8rem; padding-bottom: 1.5rem; border-bottom: 1px solid #EFF0F3; z-index:9; }
+.int .int_title:after { content: ''; display: inline-block; position: absolute; width: 2rem; height: 2rem; margin: -1rem 0 0 -1rem; border-radius: 100%; z-index:-1; }
+.int h3{ font-size: 2.1rem; line-height:2.6rem; padding: 2rem 0 1.5rem 0; }
+.int h3 > span { vertical-align: middle; }
+.int h4 { font-size: 1.6rem; padding: 2.5rem 0 1rem 0; color: #616974; font-weight: bold; }
+.int .list_noti { margin-top: 2rem; }
+.int .list_noti li { font-size: 1.4rem; padding-bottom:0.8rem; line-height:2.4rem; color: #666;}
+.int .bl_noti { border: 1px solid #FF761E; color: #FF761E; margin-bottom: 0.3rem; }
+
+/* 채널 custom */
+.ch { background: #fff; }
+.ch.group .box_bg:after { background-image:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/main_bg.jpg); }
+.ch.group .int_head h3 { font-size: 2.4rem; line-height: 3rem; letter-spacing: -0.15rem; font-weight: 500; }
+.ch.group .int_head h3:after { content:''; display: block; background:#fff; width: 3rem; height: 1px; margin-top: 1.5rem;  }
+.ch.group .int_title:after { background: #FF761E; }
+.ch.group .btn_colm1 > a { background-color: #FF761E; box-shadow:0 8px 10px rgba(255,118,30,.2); }
+
+.ch.mos .box_bg:after { background-image:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/mos_bg.jpg); }
+.ch.mos .int_head h3 { background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/logo_mos_wh.png) left center no-repeat; background-size: 14.5rem auto; height: 8rem; }
+.ch.mos .int_title:after { background: #FF761E; }
+.ch.mos .btn_colm1 > a { background-color: #FF761E; box-shadow:0 8px 10px rgba(255,118,30,.2); }
+.ch.mos .int .bl_noti { border: 1px solid #FF761E; color: #FF761E; }
+
+.ch.mta .box_bg:after { background-image:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/mta_bg.jpg); }
+.ch.mta .int_head h3 { background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/logo_mta_wh.png) left center no-repeat; background-size: 14.5rem auto; height: 8rem; }
+.ch.mta .int_title:after { background-color: #FFA100; }
+.ch.mta .btn_colm1 > a { background-color: #FFA100; box-shadow:0 8px 10px rgba(255,161,0,.2); }
+.ch.mta .int .bl_noti { border: 1px solid #FFA100; color: #FFA100; }
+
+.ch.data .box_bg:after { background-image: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/data_bg.jpg); }
+.ch.data .btn_colm1 > a { background-color: #5759a9; box-shadow: 0 8px 10px rgb(74,75,140,.2); }
+.ch.data .int_title:after { background-color: #5759a9; opacity: 0.8; }
+.ch.data .int_head h3 { background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/logo_data_wh.png) left center no-repeat; background-size: 14.5rem auto; height: 8rem; }
+.ch.data .int .bl_noti { border: 1px solid #5759a9; color: #5759a9; }
+
+.ch.cos .box_bg:after { background-image:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/cos_bg.jpg); }
+.ch.cos .int_head h3 { background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/logo_cos_wh.png) left center no-repeat; background-size: 14rem auto; height: 8rem; }
+.ch.cos .int_title:after { background-color: #0092E5; }
+.ch.cos .btn_colm1 > a { background-color: #0092E5; box-shadow:0 8px 10px rgba(0,146,229,.2); }
+.ch.cos .int .bl_noti { border: 1px solid #0092E5; color: #0092E5; }
+
+.ch.cospro .box_bg:after { background-image:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/cospro_bg.jpg); }
+.ch.cospro .int_head h3 { background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/logo_cospro_wh.png) left center no-repeat; background-size: 12rem auto; height: 8rem; }
+.ch.cospro .int_title:after { background-color: #0065B8; opacity:0.8}
+.ch.cospro .btn_colm1 > a { background-color: #0065B8; box-shadow:0 8px 10px rgba(0,101,184,.2); }
+.ch.cospro .int .bl_noti { border: 1px solid #0065B8; color: #0065B8; }
+
+/* 채널용 버튼 custom */
+.ch .btn_colm1 { animation: fade-in 500ms 500ms cubic-bezier(0.250,0.460,0.450,0.940) both; padding: 0 2rem; margin:0 auto; transform: translate(0,-2.5rem); text-align: center;}
+.ch .btn_colm1 > a { text-indent: 0.5rem; }
+.ch .btn_colm1 > a:after { content:''; display: inline-block; vertical-align: middle; margin: -0.3rem 0 0 1rem; width: 2rem; height: 2rem; background-size: 2rem auto; background-image:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_c_next_wh.png) ; } 
+.ch .btn_colm1.btn_fixed{ position: fixed; top: 8rem; width: calc(100% - 4rem); z-index:999; }
+
+
+/*-----------------------------------------------------------------
+   박스 모듈
+------------------------------------------------------------------*/
+.box_bs { position: relative; width:100%; border-radius: 10px; overflow: hidden; }
+.box_bs .top { font-size: 0.9rem; padding: 1.5rem 1rem 0.8rem 1rem; text-align: center; line-height: 1.8; background: #fff;}
+.box_bs .top p:first-child { font-size: 2rem; }
+.box_bs .top p.detail { font-size: 1.1rem; color: #666; letter-spacing: -0.08rem;  }
+
+.flex {display:flex;}
+.table_br{border-bottom:5px solid #eff0f3 !important;}
+/*-----------------------------------------------------------------
+   이벤트 
+------------------------------------------------------------------*/
+.wrap_event { padding:0; width: 100%;}
+.wrap_event img { width: 100%; }
+
+/* 이벤트 유의사항 : 모바일 */
+.event_notice { padding: 1.5rem; background: #fff; }
+.event_notice h3 { position: relative; border-bottom: 1px solid #e5e5e5; height: 2.9rem; margin-bottom: 1rem;  }
+.event_notice h3 > span { position: absolute; left:0; top:0; display: inline-block; border-bottom: 1px solid #222; padding-bottom: 1rem; font-size: 1.6rem; letter-spacing: -1px; font-weight: bold; }
+.event_notice .ul_list,.event_notice .ol_list { margin-bottom: 1.5rem; }
+.ul_list .ul_list,.ol_list .ol_list,.ol_list .ul_list,.ul_list .ol_list { margin-bottom: 0; }
+.event_notice .ul_list li { position: relative; color: #666; font-size: 1.2rem; padding-left: 2rem; padding-bottom:0.4rem; line-height:2.1rem; letter-spacing: -0.08rem; }
+.event_notice .ul_list li:before { content:''; position: absolute; left: 1rem; top: 1.2rem; display: inline-block; width: 0.2rem; height: 0.2rem; background: #868D97; vertical-align: middle; margin-top: -2px; }
+.event_notice .info { color: #222; padding: 1.8rem 0 0 0; border-top: 1px solid #EFF0F3; box-sizing: border-box; font-size: 1.2rem; text-align: center; }
+.event_notice .info:before { content:''; display: inline-block; background:url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_eve_noti.png) left center no-repeat; margin-top:-0.2rem; margin-right:0.2rem; background-size: 2.1rem auto; width: 2.1rem; height: 2.1rem; }
+.event_notice .info span { display: inline-block; }
+.event_notice .info span:after { content:''; display: inline-block; width: 1px; height: 0.9rem; background: rgba(0,0,0,0.2); vertical-align: middle; margin: 0 0.6rem; }
+.event_notice .info span:last-child:after { display: none; }
+.event_notice .notify_ { color: #FD7B28; font-size: 1.1rem; margin-bottom: 0.5rem }
+
+/* 이벤트 유의사항 : 꿀팁 */
+.event_goodtip { font-family: 'GmarketSans' ; }
+.event_goodtip > h3 { background: #043c99; color: #fff; text-align: center; font-size: 1.7rem; height: 55px; line-height: 55px; text-align: center; font-weight: 600; }
+.event_goodtip > h3 .pnt { color: #fae100; }
+.event_goodtip .box_list { margin-left: 0; padding: 20px 0; background: #fff; }
+.event_goodtip .box_list li { display: table; float: none; width: 100%; padding-left: 0; margin-bottom: 1rem; box-sizing: border-box; text-align: left; }
+.event_goodtip .box_list li:last-child { margin-bottom: 0; }
+.event_goodtip .box_list .box .thu { display: table-cell; width: 30%; }
+.event_goodtip .box_list .box .thu img { width: 100%; }
+.event_goodtip .box_list .box .tit_inner { display: table-cell; width: 60%; border-bottom: 1px solid #e5e5e5; padding: 15px; height: 60px; }
+.event_goodtip .box_list .box .tit_inner .tit { font-size: 1.6rem; }
+.event_goodtip .box_list .box .tit_inner .sub_tit { color: #043c99; font-size: 1.3rem; padding-top: 0.8rem; } 
+
+/* 이벤트 버튼 확장 */
+.event_btn { text-align: center; margin-bottom: 3.5rem; }
+.event_btn a { display: inline-block; font-size: 1.7rem; font-weight: 700; height: 5rem; line-height: 5rem; text-align: center; color: #fff; border-radius: 3px; background: #0a73c6; box-shadow: 0 8px 10px rgba(10,115,198,.2); width:90%; }
+.event_btn a:after { content:''; display: inline-block; vertical-align: middle; margin: 0.2rem 0 0 1rem; width: 1.6rem; height: 1.6rem; background-size: 1.6rem auto; 
+background-image: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/ic_c_next_wh.png); }
+
+
+.r_btn {padding: 0 1.5rem; text-align: right; margin: -3.6rem 0 0 0; z-index: 1;position: relative;}
+
+ /*-----------------------------------------------------------------
+   팝업 
+------------------------------------------------------------------*/
+.pop_wrap{ position: fixed;top:0; left:0; width: 100%; height: 100%; z-index: 1500; display: none; background: rgba(0,0,0,0.7); overflow-y: auto; }
+.pop_wrap > div { display: table; width: 100%; height: 100%; table-layout: fixed }
+.pop_wrap > div > div{display:table-cell;width:100%;vertical-align:middle}
+.pop_wrap .btn_pop_close{position:absolute;top:1.3rem;right:1.5rem;display:block;width:3rem;height:3rem;background:none}
+.pop_wrap .btn_pop_close:before{content:'';display:block;width:1px;height:100%;position:absolute;top:0;left:50%;margin-left:-1px;background:#fff;border-radius:2px;transform: rotate(45deg);}
+.pop_wrap .btn_pop_close:after{content:'';display:block;width:1px;height:100%;position:absolute;top:0;left:50%;margin-left:-1px;background:#fff;border-radius:2px;transform: rotate(-45deg);}
+.pop_data {background:#fff}
+.pop_data .input_data { padding: 2rem 1.5rem; }
+.pop_data .input_data h4 { font-size: 1.6rem; font-weight: 500; padding-bottom: 0.5rem; }
+.pop_data .tab { padding: 2rem 1.5rem 0 1.5rem; }
+.pop_data .buy_agree .agree_list .subject:after { right: 20px; }
+.pop_data .buy_agree .agree_list .subject { padding-left: 15px }
+pop_cont_inner { padding:1.5rem; }
+.pop_cont_inner ul li { margin-bottom:0.5rem; border:none; }
+.pop_title {font-size:1.7rem;line-height:5.5rem;padding:0 1.5rem;font-weight:500;color:#fff; background: #FF761E; background-image:linear-gradient(to right, #FF570D, #FD7B28); }
+.pop_title-s { font-size:1.6rem; font-weight:600; letter-spacing: -1px; color:#222; border-bottom: 1px solid #999;  padding: 2rem 0 1.2rem 0; margin: 0 1.5rem; }
+.android .pop_title{font-weight:700}
+
+.pop_wrap.type_02 > div > div{vertical-align:top}
+.pop_wrap .content_tab > li > a > span{font-size:1.5rem;padding:0 0.8rem}	
+.pop_wrap .btn_page_wrap{padding:2rem 1rem}
+.pop_wrap .agree-indivInfo { padding-top: 1.5rem; }
+.pop_wrap .agree-indivInfo__text { font-size: 1.3rem; padding: 1rem 0; }
+
+/* pop_floating 220709*/
+#wrap_fl_layer { width: 100%; height: 100%; position: fixed; left: 0; top: 0 ; z-index: 9999; background: rgba(0,0,0,0.7); }
+#wrap_fl_layer .fl_layer { width: 90%; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -60%); }
+#wrap_fl_layer .fl_layer_btns { display: flex;  justify-content: center; margin-top:: 5px; background-color: #fff; border-radius: 5px; }
+#wrap_fl_layer .fl_layer_btns > a {  flex:1; height: 45px; line-height: 45px; text-align: center;  }
+#wrap_fl_layer.open { display: block; }
+#wrap_fl_layer.close { display: none; }
+.animate { -webkit-animation-duration: 0.9s; animation-duration: 0.9s; -webkit-animation-fill-mode: both; animation-fill-mode: both; }
+.modalfadeInUp { -webkit-animation-name: modalfadeInUp; animation-name: modalfadeInUp; }
+@keyframes modalfadeInUp { 
+	0% { opacity: 0; top: 52%; }
+	100% { opacity: 1; top: 50%; } 
+}
+
+/* pop : modal-pop */
+.modal-pop {position:absolute;top:0;left:0;width:100%;height:100%;z-index:500000;background: rgba(0,0,0,0.6); margin-top:0 !important;}
+.modal-pop .pop_wrap{width:800px; margin:80px auto 0 auto;}
+.modal-pop .pop_data{position:relative;background:#fff; -webkit-border-radius:10px;-moz-border-radius:10px;border-radius:10px; overflow:hidden; padding-bottom:20px;}
+.modal-pop .pop_data table th{font-size:14px !important; line-height:20px; font-weight:bold; text-align:center; }
+.modal-pop .pop_data table td{letter-spacing:0 !important; padding:5px 8px !important; font-size:12px !important; line-height:20px;}
+.modal-pop .pop_in{padding:20px;}
+.modal-pop .pop_title{font-size:24px; font-weight:normal; letter-spacing: -1.5px; border-bottom:1px solid #717883; padding:20px; background:#767b88; color:#fff; font-family: 'Roboto','Roboto', 'Noto Sans'; font-weight: 500;}
+.modal-pop .pop_title-s { font-size: 18px; font-weight: 600; letter-spacing: -1.5px; padding-bottom: 12px; color:#222; font-family: 'Roboto','Roboto', 'Noto Sans'; }
+.modal-pop .pos-x{position:absolute;top:5px;right:5px;padding:15px;}
+ /*-----------------------------------------------------------------
+   css3 Animation
+------------------------------------------------------------------*/
+/* 효과 적용을 위한 class */
+.ani-zoom-in { animation: zoom-in 800ms cubic-bezier(0.250,0.460,0.450,0.940) both; }
+.ani-top-bottom { animation: top-bottom 800ms cubic-bezier(0.250,0.460,0.450,0.940) both; }
+.ani-bottom-top { animation: bottom-top 800ms cubic-bezier(0.250,0.460,0.450,0.940) both; }
+
+.delay-1 { animation-delay: 0ms; }
+.delay-2 { animation-delay: 100ms; }
+.delay-3 { animation-delay: 300ms; }
+.delay-3 { animation-delay: 500ms; }
+
+/* 키프레임 애니메이션 속성 */
+@keyframes fade-in{
+   0% {
+      opacity:0;
+   }
+   100% {
+      opacity:1;
+	}
+}
+@keyframes zoom-in{
+   0% {
+	  transform: scale(1.2);
+   }
+   100% {
+      transform: scale(1);
+	}
+}
+@keyframes top-bottom{
+   0% {
+      opacity:0;
+	  transform:translateY(-2.5rem);
+   }
+   100% {
+      opacity:1;
+	  transform:translateY(0);
+	}
+}
+@keyframes bottom-top{
+   0% {
+      opacity:0;
+	  transform:translateY(0);
+   }
+   100% {
+      opacity:1;
+	  transform:translateY(-2.5rem);
+	}
+}
+
+
+ /*-----------------------------------------------------------------
+   해상도 340px 이하 : 모바일 작은화면 
+------------------------------------------------------------------*/
+@media screen and (max-width:340px){
+	html { font-size: 9px; }
+}
+
+
+.fl-poupbox {
+border-radius: 8px;
+transform:translate(-50%, -50%) !important;
+display: flex;flex-direction: column;
+background: linear-gradient(to right, #1b1827, #2f1f35);
+}
+
+.title_container {
+text-align: center;
+padding: 3rem 0 0 0;
+}
+.title1 {
+line-height:2.5rem;
+color:#fff;
+}
+.title2 {
+font-size: 2.4rem;
+    line-height: 2.5rem;
+    font-weight: 900;
+    letter-spacing: -2.5px;
+    color: #ffffff !important;
+}
+.title2 span {
+font-size: 2.6rem;
+    line-height: 2.8rem;
+    font-weight: 300;
+    letter-spacing: -1.5px;
+    font-family: 'Roboto';
+    font-weight: 700;
+    color: #4cb2f4 !important;
+}
+.fl-poupbox-title {
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+width: 100%;
+height: auto;
+align-items:center;
+padding:0 0 3rem 0;
+}
+
+.fl-poupbox .point {
+font-weight: 700;
+color: #54b2f4 !important;
+}
+
+.popup-btn {border: 2px solid #54b2f4;
+    display: inline-block;
+    color: #54b2f4;
+    padding: 0.6rem 1.2rem;
+    margin: 1rem 0 2rem 0;
+    border-radius: 4px;}
+
+	.fl-layer-btns {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    width: 100%;
+    line-height: 48px;
+    border-radius: 0 0 8px 8px;
+    background: #fff;
+}
+.fl-layer-btns a:first-child {
+    text-align: left;
+    width: 50%;
+    font-size: 14px;
+    padding: 0 24px;
+}
+.fl-layer-btns a:last-child {
+    text-align: right;
+    width: 50%;
+    font-size: 14px;
+    padding: 0 24px;
+}
+
+
+/*-----------------------------------------------------------------
+  대학교 시험 접수 페이지
+------------------------------------------------------------------*/
+* {
+  box-sizing: border-box;
+}
+
+.exam_it_test-wrap {
+	padding:70px 20px;
+}
+
+.exam_it_test {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  gap: 32px;
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #ffffff;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.exam_it_test .exam_it_con {
+	display:flex;
+	justify-content:center;
+	align-items:center;
+}
+
+/* ---- 접수 카드 (탭 없는 단일 카드) ---- */
+.exam_it_test .exam_it-card {
+  width: 100%;
+  max-width: 840px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 32px;
+  border: 2px solid #404040;
+  border-radius: 12px;
+}
+
+.exam_it_test .exam_it-card__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.exam_it_test .exam_it-card__logo {
+  height: 80px;
+  width: auto;
+  display: block;
+}
+
+.exam_it_test .exam_it-card__intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+.exam_it_test .exam_it-card__title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin: 0;
+  font-weight: 600;
+  font-size: 20px;
+  color: #000000;
+}
+
+.exam_it_test .exam_it-card__subtitle {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #4b5563;
+}
+
+/* 표 하단 접수 버튼 */
+.exam_it_test .submit-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 20px 10px;
+  background: #fd7b28;
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  color: #ffffff;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.exam_it_test .submit-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #000000;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.exam_it_test .submit-btn:hover::before {
+  opacity: 0.1;
+}
+
+.exam_it_test .submit-btn__label {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---- 응시료/시험대상/준비물/유의사항 표 ---- */
+.exam_it_test .info-table-wrap {
+  width: 100%;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.exam_it_test .info-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: inherit;
+}
+
+.exam_it_test .info-table--wide th,
+.exam_it_test .info-table--wide td {
+  font-size: 14px;
+}
+
+.exam_it_test .info-table__label2 {
+  width: 150px;
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+  color: #4b5563;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+  padding: 20px 50px;
+  vertical-align:middle;
+}
+
+.exam_it_test .info-table__label2--last {
+  border-bottom: none;
+}
+
+.exam_it_test .info-table__value2 {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  color: #4b5563;
+  text-align: left;
+  padding: 20px;
+  font-weight: 600;
+}
+
+.exam_it_test .info-table__value2--last {
+  border-bottom: none;
+}
+
+.exam_it_test .info-table__value2--stack {
+  vertical-align: top;
+}
+
+.exam_it_test .info-table__value2-inner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.exam_it_test .info-table__value2-inner--stack {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.exam_it_test .info-table__value2-inner--stack > * {
+  margin: 0;
+}
+
+.exam_it_test .info-table__original {
+  color: #9ca3af;
+  font-weight: 500;
+  text-decoration: line-through;
+}
+
+.exam_it_test .info-table__icon {
+  width: 15px;
+  height: 15px;
+}
+
+.exam_it_test .info-table__price {
+  color: #111827;
+  font-weight: 600;
+}
+
+.exam_it_test .info-table__note {
+  color: #4b5563;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.exam_it_test .info-table__line {
+  margin: 0;
+}
+
+.exam_it_test .info-table__line--dark {
+  color: #111827;
+}
+
+.exam_it_test .info-table__warning {
+  color: #dc2626;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* PC에서는 스크롤은 되지만 스크롤바는 안 보이게 */
+@media (min-width: 1025px) {
+  html {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* 구형 Edge/IE */
+  }
+  html::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, 최신 Edge */
+  }
+}
+
+/* ==========================================================================
+   반응형 - 태블릿
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .exam_it_test .exam_it-card {
+    max-width: 100%;
+  }
+
+  .exam_it_test .info-table__label2 {
+    width: 120px;
+    padding: 20px 16px;
+  }
+}
+
+/* ==========================================================================
+   반응형 - 모바일
+   ========================================================================== */
+@media (max-width: 768px) {
+  .exam_it_test .exam_it-card {
+    padding: 16px;
+  }
+
+  .exam_it_test .exam_it-card__title {
+    font-size: 16px;
+  }
+
+  .exam_it_test .exam_it-card__logo {
+    height: 60px;
+    width: auto;
+  }
+
+  .exam_it_test .info-table__label2 {
+    width: 90px;
+    padding: 16px 8px;
+  }
+
+  .exam_it_test .info-table__value2 {
+    padding: 16px 8px;
+  }
+
+  .exam_it_test .info-table__note {
+    display: block;
+    margin-top: 2px;
+  }
+}

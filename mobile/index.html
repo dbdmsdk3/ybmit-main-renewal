@@ -5,12 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>YBM IT 모바일 메인 | YDS 시안</title>
 
-  <!-- [시안 확인용 · 서버에 복사하지 않음] 운영 모바일 사이트에 이미 있는 CSS · JS (주소만 www.ybmit.com 절대 주소로 바꿈) -->
-  <link rel="stylesheet" href="https://www.ybmit.com/m/resources/css/default.css?ver202509">
-  <script src="https://www.ybmit.com/m/resources/js/jquery.js"></script>
-  <script src="https://www.ybmit.com/m/resources/js/common.js"></script>
-  <script src="https://www.ybmit.com/m/resources/js/swiper.min.js"></script>
-  <script src="https://upsisa.ybmnet.co.kr/platform/design_ybmnet_co_kr/resources/js/jquery.cookie.js"></script>
+  <!-- [시안 확인용 · 서버에 복사하지 않음] 운영 모바일 사이트에 이미 있는 CSS · JS 의 복사본 (preview-assets/)
+       외부 사이트가 막힌 브라우저에서도 시안이 보이도록 운영 파일을 그대로 받아 둠. 서버에는 원래 파일이 있으므로 올리지 않는다.
+       (default.css 의 글꼴 font.css 불러오기 한 줄만 뺌 — 이 화면에서 쓰지 않는 글꼴) -->
+  <link rel="stylesheet" href="preview-assets/css/default.css">
+  <script src="preview-assets/js/jquery.js"></script>
+  <script src="preview-assets/js/common.js"></script>
+  <script src="preview-assets/js/swiper.min.js"></script>
+  <script src="preview-assets/js/jquery.cookie.js"></script>
   <script>
     // 운영 페이지 head 스크립트 그대로 (상단 바 스크롤 · 시험접수)
     $(function() {
@@ -30,11 +32,15 @@
 
   <!-- ▼ [서버 head 에 추가] YDS + 이 디자인 CSS : 기존 default.css 다음에 넣는다 ▼
        (회사 적용 시 YDS 주소는 https://design.ybmnet.co.kr/yds/dist/ybm-ds.css 로) -->
-  <link rel="stylesheet" href="https://luvms012-rgb.github.io/yds/dist/ybm-ds.css">
+  <!-- [시안 확인용] YDS 공개 주소(luvms012-rgb.github.io/yds/dist, v1.2.0) 의 ybm-ds.css 와 글꼴을 고치지 않고 그대로 받아 둔 복사본.
+       서버에는 https://design.ybmnet.co.kr/yds/dist/ybm-ds.css 를 쓴다 -->
+  <link rel="stylesheet" href="preview-assets/yds/ybm-ds.css">
   <link rel="stylesheet" href="m-header.css">
   <link rel="stylesheet" href="m-menu.css">
   <link rel="stylesheet" href="m-main.css">
   <!-- ▲ [서버 head 에 추가] 여기까지 ▲ -->
+  <!-- [시안 확인용 · 서버에 올리지 않음] 로고 이미지를 이 폴더 복사본으로 -->
+  <link rel="stylesheet" href="preview-assets/preview-images.css">
 </head>
 
 <body>
@@ -258,23 +264,23 @@
       </div>
       <!-- 3 아이콘 메뉴 -->
 
-      <!-- 이벤트 배너 (운영에서는 JSP 가 배너 목록을 넣는다) -->
+      <!-- 이벤트 배너 (운영에서는 JSP 가 배너 목록을 넣는다. 시안 이미지는 preview-assets 복사본) -->
       <div class="main_visual">
         <div class="swiper-container main_visual_slide">
           <div class="swiper-wrapper">
             <div class="swiper-slide">
               <a href="https://www.ybmit.com/m_event/event_20260930.jsp" target="_self">
-                <p class="th_img"><img src="https://moscontrol.ybmit.com/Data/main/YBM IT 이벤트 목록, 모바일 메인 600_290(5).jpg" alt=""/></p>
+                <p class="th_img"><img src="preview-assets/images/banner1.jpg" alt=""/></p>
               </a>
             </div>
             <div class="swiper-slide">
               <a href="https://ybmit.com/cs/notice_detail.jsp?keyIndex=3418" target="_self">
-                <p class="th_img"><img src="https://moscontrol.ybmit.com/Data/main/M_600_290.jpg" alt=""/></p>
+                <p class="th_img"><img src="preview-assets/images/banner2.jpg" alt=""/></p>
               </a>
             </div>
             <div class="swiper-slide">
               <a href="https://smartstore.naver.com/kegbook/category/b3b533438a274d64979e981f0aedf386?cp=1" target="_new">
-                <p class="th_img"><img src="https://moscontrol.ybmit.com/Data/main/SBS_365_600290.jpg" alt=""/></p>
+                <p class="th_img"><img src="preview-assets/images/banner3.jpg" alt=""/></p>
               </a>
             </div>
           </div>
@@ -298,7 +304,7 @@
 
     <!-- footer : 운영 원본 그대로 (이번 작업 범위 아님) -->
     <footer id="footer">
-      <div class="brand_foot"><img src="https://imagesisa.ybmnet.co.kr/platform/common/logo/ybm_ybm.svg"></div>
+      <div class="brand_foot"><img src="preview-assets/images/ybm_ybm.svg"></div>
       <ul class="footer_menu">
         <li><a href="https://www.ybmnet.co.kr/common/login.asp?url=/&what=www.ybmit.com">로그인</a></li>
         <li><a href="/main/index.jsp?ckr=p">PC버전</a></li>

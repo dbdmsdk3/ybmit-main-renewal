@@ -1,0 +1,9 @@
+/* [깃허브 시안 확인용 · 서버에 올리지 않음]
+   m-header.css · m-main.css 가 쓰는 외부 이미지(로고)를 이 폴더 복사본으로 바꿔 보여 준다.
+   외부 사이트가 막힌 브라우저에서도 시안이 보이게 하려는 것뿐, 서버 CSS 에는 영향 없음 */
+#header .header_wrap h1 a,
+#header .header_wrap.nav_trans h1 a { background-image: url(images/ybmit.svg); }
+#container.main .main_exam .box_bs.mos .logo    { background-image: url(images/logo_mos_rec.png); }
+#container.main .main_exam .box_bs.cos .logo    { background-image: url(images/logo_cos_rec.png); }
+#container.main .main_exam .box_bs.cospro .logo { background-image: url(images/logo_cospro_rec.png); }
+#container.main .main_exam .box_bs.data .logo   { background-image: url(images/logo_data_rec.png); }

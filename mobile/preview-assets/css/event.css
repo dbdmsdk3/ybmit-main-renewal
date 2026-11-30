@@ -1,0 +1,83 @@
+/*-----------------------------------------------------------------
+   event.css
+------------------------------------------------------------------*/
+.event-head { border-radius: 20px; overflow: hidden; width: 100%; }  /* 이미지 삽입 형태 */
+.event-head img { max-width: 100%; }
+.event-head br { font-size: 0; }
+.event-head .title { font-size: 32px; text-shadow: 0 20px 10px rgb(0 0 0 / 5%); color: #fff; font-weight: 600; line-height: 1.1; letter-spacing: -2px; } 
+.event-head .sub-title { font-size: 20px; color: #fff; font-weight: 600; padding-top: 15px; letter-spacing: -1px; } 
+.event-head .descript { font-size: 15px; color: #fff; padding-top: 15px; font-weight: 400; letter-spacing: -0.5px; line-height: 1.4; } 
+.event-head__left { padding: 40px; } 
+.event-head__center { padding: 40px; text-align: center; } 
+
+.event-box { font-family: 'Pretendard'; width: 100%; padding: 10px; margin-top: 10px; background-color: #fff; border-radius: 20px; box-sizing: border-box; }
+.event-box__head { position: relative; text-align: center; padding-top: 10px; padding-bottom: 15px; }
+.event-box__title { font-size: 20px; font-weight: 600; }
+.event-box__title-m { font-size: 18px; font-weight: bold; padding: 15px 0;}
+.event-box__date { font-size: 18px; font-weight: 500; padding-top: 10px; }
+.event-box__body { display: flex; flex-direction: column; padding: 15px 0; width: 100%; text-align: center; border-top: 1px solid #ddd; }
+.event-box__item { position: relative; width: 100%; display: flex; justify-content: center; padding-bottom: 0.5rem; }
+.event-box__item .item-title { font-size: 24px; padding: 10px 0; font-weight: 500; }
+.event-box__item .event-bl { position: absolute; top: -84px; left: calc(50% + 45px); }
+.event-box__txt { padding-top: 20px; font-size: 15px; }
+.event-box__tit { font-size: 17px; padding-top: 15px; }
+.event-box__discount { padding-top: 10px; font-size: 22px; font-weight: 500; letter-spacing: -1px; }
+
+/* 이벤트 기간 */
+.event-boxDate {}
+.event-boxDate__dl { display: flex; margin-bottom: 10px; width: 100%; }
+.event-boxDate__dt { display: inline-block; text-align: center; vertical-align: middle; height: 24px; line-height: 24px; border-radius: 30px; font-size: 13px; min-width: 60px; padding: 0 12px; background-color: #eff0f3; color: #444;  }
+.event-boxDate__dd { font-size: 18px; vertical-align: middle; margin-left: 10px; line-height: 1.6; font-size: 16px; }
+.event-boxDate__p { font-size: 15px; margin-left: 96px; font-size: 14px; }
+
+/* 프로세스 */
+.process { color: #222; }
+.process__head { text-align: center; font-size: 18px; padding: 20px 0 ; }
+.process__foot { text-align: center; font-size: 1.8rem; padding: 5rem 0; border-top: 1px solid rgba(255,255,255,0.2);}
+.process__head br,.process__foot br { display: none; }
+.process__underline { border-bottom: 1px solid var(--pointColor); color: var(--pointColor); }
+.process__list { display: flex; flex-direction: column; justify-content: space-between; }
+.process__item { width: 100%; }
+.process__item:last-child .process-step:before { display: none; }
+/* 프로세스 step */
+.process-step { position: relative; display: flex; width: 100%; margin-bottom: 15px; }
+.process-step:before { content: ''; position: absolute; top: 25px; width: 1px; left: 13px; height: 100%; background-color: #ccc; }
+.process-step__num { z-index: 9; display: flex; justify-content: center; align-items: center; width: 28px; height: 28px; border-radius: 50%; background-color: #222; color: #fff; font-size: 14px; font-weight: 500; }
+.process-step__txt { font-size: 15px; font-weight: 500; padding-top: 5px; flex: 2; padding-left: 20px;}
+
+/*카드이미지*/
+.downImg-wrap { text-align: center; width: 100%; padding: 0 0 10px 0;}
+.downImg { display: inline-block; position: relative; border-radius: 1.5rem; overflow: hidden; } 
+.downImg:before { content: ''; z-index: 1; position: absolute; bottom: 0; left: 0; right: 0; width: 100%; height: 58%; background: linear-gradient( to bottom, rgba(0,0,0,0), rgba(0,0,0,0.80) 100%); }
+.downImg__btn { z-index:999; position: absolute; top: 70%; left: 50%; transform: translate(-50%, -50%); background-color: #fff; border-radius: 30px; padding: 0 10px; line-height: 36px; height: 36px; text-align: center; color: #444; font-size: 15px;  }
+.downImg__btn .icon { width: 14px; height: 14px; margin-left: 5px; }
+
+.box-notice { background-color: #f3f3f3; padding: 10px; border-radius: 10px; margin-bottom: 10px; }
+.box-notice__tit { font-size: 16px; font-weight: 600; padding: 10px 0; }
+.box-notice__item { position: relative; padding-left: 10px; font-size: 12px; line-height: 1.8; font-weight: 300; color: #444; letter-spacing: 0; }
+.box-notice__item:before { content: ''; display: inline-block; position: absolute; left: 0; top: 10px; vertical-align: middle; margin-right: 10px; margin-top: -2px; background-color: #666; width: 3px; height: 3px; border-radius: 100%; }
+.box-notice__item.pnt_c:before { background-color: #FD7B28; }
+
+.item-price { line-height: 1.7; }
+.item-price__stat { display: inline-block; vertical-align: middle; font-size: 16px; font-weight: 500; text-align: center; width: 35px; height: 35px; line-height: 35px; color: #222; background-color: #eff0f3; border-radius: 100%; }
+.item-price__discount { display: inline-block; vertical-align: middle; font-weight: 600; font-size: 20px; position: relative; margin: 0 15px 0 5px; }
+.item-price__discount:before { content:''; position: absolute; left: 0; right: 0 ; bottom: 50%; display: inline-block; background-color: #222;  height: 1px; }
+.item-price__discount > span { display: inline-block; vertical-align: middle; font-weight: 400; font-size: 0.9em; margin-top: -4px; opacity: 0.7; }
+.event-box__btns { display: flex; flex-direction: column; text-align: center; }
+
+/* 독립 block */
+/* 이벤트버튼  */
+.event-btn { display: inline-block; width: 100%; height: 45px; line-height: 45px; border-radius: 40px; font-size: 17px; font-weight: 600; font-family: 'Pretendard'; }
+.event-btn + .event-btn { margin-top: 10px; }
+.event-btn--main { background-color: #FF761E; color: #fff !important; }
+.event-btn--sub { background-color: #878d96; color: #fff; }
+
+/* 블릿 */
+.event-bl { display: inline-block; width: 40px; height: 40px; line-height: 40px; font-size: 15px; font-weight: 600; color: #fff; }
+.event-bl--circle { border-radius: 100%; box-shadow: inset 0px 0px 0px 3px #fff; border: 1px solid #FF761E; background-color: #FF761E;  }
+
+/* etc */
+br { font-size: 0; }
+
+
+.last_day {text-align:center; margin:10px 0 0 0 }
