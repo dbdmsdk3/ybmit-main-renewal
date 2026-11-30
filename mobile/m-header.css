@@ -1,10 +1,16 @@
+/* ████████████████████████████████████████████████████████████████████████
+   ████ [서버 복사] 여기부터 ▼ 끝 표시(▲)까지 통째로 복사 ████
+   붙여 넣을 곳 : 서버 모바일 CSS /m/resources/css/module.css 맨 끝 (기존 내용은 지우지 않고 이어 붙인다)
+   붙이는 순서 : m-header.css → m-menu.css → m-main.css
+   ████████████████████████████████████████████████████████████████████████ */
+
 /* =========================================================
-   YBM IT 모바일 — 상단 바 (YDS 디자인 덮어쓰기)
-   - HTML : 서버 원본 그대로 (class 추가 없음). 기존 #header 안 상단 바(.header_wrap)에만 적용
-   - ※ #header 는 모바일 모든 페이지가 같이 쓰므로 이 CSS 는 모바일 메인(/m/index_m.jsp)에서만 불러온다
-   - 열고 닫기는 개발 스크립트 common.allMenuOpen() 그대로 (#header.open)
-   - 서버에서 기존 default.css 다음에 불러온다
-   - 색 · 간격 · 글자 · 모서리는 --ds-* 토큰만, YDS 에 없는 치수(로고 · 아이콘 크기, 선 굵기)만 숫자
+   m-header.css — 모바일 상단 바 YDS 디자인 (.IT_m_header)
+   - 개발자 HTML · 스크립트 · CSS 는 그대로 두고 모양만 바꾼다. class · id · 링크 · 동작은 건드리지 않는다.
+   - PC 의 .IT_main_nav 처럼, <header id="header"> 를 <div class="IT_m_header"> 틀로 감싼 페이지에서만 적용된다.
+     (틀이 없는 페이지는 지금 모양 그대로)
+   - 모든 선택자를 ".IT_m_header …" 로 시작해 개발자 CSS 보다 우선한다. (!important 없음)
+   - 색 · 글자 크기 · 간격 · 모서리는 YDS 토큰(--ds-*)만, YDS 에 없는 치수(막대 높이 56, 로고 · 아이콘 크기)만 숫자
    - 로고는 design.ybmnet.co.kr 주소라 따로 올릴 이미지 없음
 
    1) 상단 바
@@ -12,29 +18,29 @@
 
 /* ---------- 1) 상단 바 : YDS Top App Bar 모양 (흰 바탕 · 로고 · 메뉴 아이콘) ----------
    스크롤 위치에 따라 바뀌는 nav_trans / nav_wh 는 둘 다 같은 흰 바탕으로 */
-#header .header_wrap,
-#header .header_wrap.nav_trans,
-#header .header_wrap.nav_wh {
+.IT_m_header .header_wrap,
+.IT_m_header .header_wrap.nav_trans,
+.IT_m_header .header_wrap.nav_wh {
   height: 56px;
   background: var(--ds-color-bg-layer-default);
   border-bottom: 1px solid var(--ds-color-stroke-neutral-muted);
 }
-#header .header_wrap h1 { left: var(--ds-space-x4); width: 120px; height: 56px; }
-#header .header_wrap h1 a,
-#header .header_wrap.nav_trans h1 a {
+.IT_m_header .header_wrap h1 { left: var(--ds-space-x4); width: 120px; height: 56px; }
+.IT_m_header .header_wrap h1 a,
+.IT_m_header .header_wrap.nav_trans h1 a {
   background-image: url(https://design.ybmnet.co.kr/ds/logo/ybmit.svg);
   background-size: auto 24px;
 }
 /* 전체 메뉴 버튼 : 원본 세 줄(span)은 숨기고 YDS menu 아이콘 */
-#header .header_wrap .btn_all_menu {
+.IT_m_header .header_wrap .btn_all_menu {
   right: var(--ds-space-x1_5);
   width: 44px;
   height: 44px;
   margin-top: -22px;
   color: var(--ds-color-fg-neutral);
 }
-#header .header_wrap .btn_all_menu > span { display: none; }
-#header .header_wrap .btn_all_menu::before {
+.IT_m_header .header_wrap .btn_all_menu > span { display: none; }
+.IT_m_header .header_wrap .btn_all_menu::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -46,3 +52,5 @@
   mask: var(--ds-icon-menu) center / contain no-repeat;
 }
 
+
+/* ▲▲▲ [서버 복사] m-header.css 끝 ▲▲▲ */
