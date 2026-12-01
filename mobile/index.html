@@ -30,17 +30,13 @@
     }
   </script>
 
-  <!-- ▼ [서버 head 에 추가] YDS + 이 디자인 CSS : 기존 default.css 다음에 넣는다 ▼
-       (YDS 는 토큰 파일만 : 컴포넌트 CSS ybm-ds.css 는 쓰지 않는다) -->
-  <!-- [시안 확인용] 서버 /resources/css/ds/yds.css (PC 와 같은 YDS 토큰 파일) 를 그대로 받아 둔 복사본.
-       서버 모바일 head 에는 <link rel="stylesheet" type="text/css" href="/resources/css/ds/yds.css" /> 한 줄 -->
-  <!-- [시안 확인용] Pretendard 글꼴 (서버 head 에는 PC 와 같은 jsdelivr 주소 한 줄. 여기는 그 CSS 와 쓰는 굵기 4개 글꼴 파일만 그대로 받아 둔 복사본) -->
+  <!-- ※ head 는 서버에 복붙할 것 없음 (yds.css 는 서버에 이미 연결됨, CSS 는 module.css 맨 끝에 붙임)
+       아래 link 들은 이 시안 화면을 보기 위한 것 -->
   <link rel="stylesheet" href="preview-assets/pretendard/dist/web/static/pretendard.min.css">
   <link rel="stylesheet" href="preview-assets/ds/yds.css">
   <link rel="stylesheet" href="m-header.css">
   <link rel="stylesheet" href="m-menu.css">
   <link rel="stylesheet" href="m-main.css">
-  <!-- ▲ [서버 head 에 추가] 여기까지 ▲ -->
   <!-- [시안 확인용 · 서버에 올리지 않음] 로고 이미지를 이 폴더 복사본으로 -->
   <link rel="stylesheet" href="preview-assets/preview-images.css">
 </head>
@@ -48,11 +44,9 @@
 <body>
   <!-- wrap -->
   <section id="wrap">
-<!-- ████████████████████████████████████████████████████████████████████
-     ▼▼▼ [header 영역 시작] ▼▼▼  위 막대 : 운영 원본 그대로 + 바깥에 <div class="IT_m_header"> 틀 두 줄만 추가
-     (전체 메뉴 side_menu 는 이 header 안에 있다 : 아래 menu 영역. 틀은 header 를 닫은 뒤에 닫는다)
-     ████████████████████████████████████████████████████████████████████ -->
-    <div class="IT_m_header"><!-- ★ 추가 : 상단 바 디자인 틀 시작 -->
+    <!-- header -->
+    <!-- ✂ [복붙 1] 한 줄 추가 : <header id="header"> 바로 위 -->
+    <div class="IT_m_header IT_m_menu">
     <header id="header">
 
       <!-- header_wrap -->
@@ -61,14 +55,7 @@
         <a href="javascript:common.allMenuOpen();" class="btn_all_menu"><span></span><span></span><span></span></a>
       </section>
       <!-- header_wrap -->
-<!-- ▲▲▲ [header 영역 끝] ▲▲▲ -->
 
-<!-- ████████████████████████████████████████████████████████████████████
-     ▼▼▼ [menu 영역 시작] ▼▼▼  전체 메뉴 : 운영 원본 그대로 + 바깥에 <div class="IT_m_menu"> 틀 두 줄 추가
-     ★ 표시가 바뀐 곳 : Generative AI 메뉴 추가
-     (로그인 상태에 따라 JSP 가 바꿔 넣는 .side_top 안쪽은 서버 원래 코드를 그대로 쓴다. 이 블록은 로그아웃 화면)
-     ████████████████████████████████████████████████████████████████████ -->
-      <div class="IT_m_menu"><!-- ★ 추가 : 전체 메뉴 디자인 틀 시작 -->
       <!-- side_menu -->
       <!-- Google Tag Manager (noscript), GTM, 20230829 : 운영 원본 그대로 -->
       <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WX5B2KK8"
@@ -104,10 +91,11 @@
                 <li class="menu_02">
                   <a href="/m_test_rec/main.jsp">시험접수</a>
                 </li>
-                <!-- ★ 추가 : Generative AI 메뉴 (주소는 개발 쪽에서 넣어 주세요) -->
+                <!-- ✂ [복붙 3] 시작 : 메뉴 li 추가 — <li class="menu_02"> 시험접수 다음, <li class="menu_03"> MOS 앞 (주소 # 은 개발 쪽에서) -->
                 <li class="menu_11">
                   <a href="#">Generative AI</a>
                 </li>
+                <!-- ✂ [복붙 3] 끝 -->
                 <li class="menu_03">
                   <a href="/m_about/mos.jsp">MOS</a>
                 </li>
@@ -165,23 +153,16 @@
         </div>
       </aside>
       <!-- side_menu -->
-      </div><!-- ★ 추가 : // .IT_m_menu -->
-<!-- ▲▲▲ [menu 영역 끝] ▲▲▲ -->
 
-    </header><!-- 운영 원본 그대로 (header 를 닫는 태그) -->
-    </div><!-- ★ 추가 : // .IT_m_header -->
+    </header>
+    <!-- ✂ [복붙 2] 한 줄 추가 : </header> 바로 아래 -->
+    </div>
+    <!-- header -->
 
-
-<!-- ████████████████████████████████████████████████████████████████████
-     ▼▼▼ [main 영역 시작] ▼▼▼  운영 원본 그대로 (m-main.css 적용)
-     ▼▼▼ [main 영역 시작] ▼▼▼  운영 원본 그대로 + container 바로 안쪽에 <div class="IT_m_main"> 틀 두 줄 추가
-     (틀은 container 를 감싸지 않고 안쪽 내용만 감싼다 : container 맨 끝 닫는 div(/mkt_popup_overlay) 때문)
-     (카드 순서 · 시험소개 버튼 숨김 · 로고 · 아이콘은 모두 m-main.css 에서 처리 — 기존 카드 HTML 순서는 그대로)
-     ※ 운영 원본 container 맨 끝의 닫는 div (주석 /mkt_popup_overlay) 는 서버 코드 그대로 둔다
-     ████████████████████████████████████████████████████████████████████ -->
     <!-- container -->
     <section id="container" class="main">
-      <div class="IT_m_main"><!-- ★ 추가 : 메인 디자인 틀 시작 -->
+      <!-- ✂ [복붙 4] 한 줄 추가 : <section id="container" class="main"> 바로 아래 -->
+      <div class="IT_m_main">
       <!-- box_bg-->
       <div class="box_bg"></div>
       <!-- box_bg-->
@@ -193,7 +174,7 @@
         </form>
 
         <ul>
-          <!-- ★ 추가 : 생성형 AI 카드 (접수 · 소개 주소는 개발 쪽에서 넣어 주세요) -->
+          <!-- ✂ [복붙 6] 시작 : AI 카드 li 추가 — <ul> 바로 아래, MOS <li> 앞 (주소 # 은 개발 쪽에서) -->
           <li>
             <section class="box_bs ai">
               <div class="top">
@@ -206,12 +187,13 @@
               </div>
             </section>
           </li>
+          <!-- ✂ [복붙 6] 끝 -->
 
           <li>
             <section class="box_bs mos">
               <div class="top">
                 <p class="logo"></p>
-                <p class="detail">Microsoft 인증 자격증</p><!-- ★ 글자 : MOS → Microsoft 인증 자격증 -->
+                <p class="detail">Microsoft 인증 자격증</p><!-- ✂ [복붙 7-1] 이 줄로 교체 : 원본 <p class="detail">MOS</p> -->
               </div>
               <div class="btn_tbl">
                 <a href="javascript:goRec('MOS')" class="btn_fill size_lg">시험접수</a>
@@ -224,7 +206,7 @@
             <section class="box_bs data">
               <div class="top">
                 <p class="logo"></p>
-                <p class="detail">데이터분석<br class="m-br">기술평가</p><!-- ★ 글자 : DATA (데이터분석기술평가) → 데이터분석기술평가 -->
+                <p class="detail">데이터분석<br class="m-br">기술평가</p><!-- ✂ [복붙 7-2] 이 줄로 교체 : 원본 <p class="detail">DATA (데이터분석기술평가)</p> -->
               </div>
               <div class="btn_tbl">
                 <a href="javascript:goRec('DATA')" class="btn_fill size_lg">시험접수</a>
@@ -237,7 +219,7 @@
             <section class="box_bs cos">
               <div class="top">
                 <p class="logo"></p>
-                <p class="detail">코딩활용<br class="m-br">능력시험</p><!-- ★ 글자 : COS (코딩활용능력시험) → 코딩활용능력시험 -->
+                <p class="detail">코딩활용<br class="m-br">능력시험</p><!-- ✂ [복붙 7-3] 이 줄로 교체 : 원본 <p class="detail">COS (코딩활용능력시험)</p> -->
               </div>
               <div class="btn_tbl">
                 <a href="javascript:goRec('COS')" class="btn_fill size_lg">시험접수</a>
@@ -250,7 +232,7 @@
             <section class="box_bs cospro">
               <div class="top">
                 <p class="logo"></p>
-                <p class="detail">코딩전문가<br class="m-br">자격시험</p><!-- ★ 글자 : COS Pro (코딩전문가자격시험) → 코딩전문가자격시험 -->
+                <p class="detail">코딩전문가<br class="m-br">자격시험</p><!-- ✂ [복붙 7-4] 이 줄로 교체 : 원본 <p class="detail">COS Pro (코딩전문가자격시험)</p> -->
               </div>
               <div class="btn_tbl">
                 <a href="javascript:goRec('PRO')" class="btn_fill size_lg">시험접수</a>
@@ -305,10 +287,10 @@
       </div>
       <!-- 공지사항 -->
 
-      </div><!-- ★ 추가 : // .IT_m_main  (서버에서는 이 줄 다음에 원래 있던 닫는 div /mkt_popup_overlay 가 온다) -->
+      <!-- ✂ [복붙 5] 한 줄 추가 : 서버 원본 </div><!- - /mkt_popup_overlay - -> 줄 바로 위 (원본 </div> 는 지우지 않음) -->
+      </div>
     </section>
     <!-- container -->
-<!-- ▲▲▲ [main 영역 끝] ▲▲▲ -->
 
 
     <!-- footer : 운영 원본 그대로 (이번 작업 범위 아님) -->

@@ -6,11 +6,10 @@
 /* =========================================================
    m-menu.css — 모바일 전체 메뉴 YDS 디자인 (.IT_m_menu)
    - 개발자 HTML · 스크립트 · CSS 는 그대로 두고 모양만 바꾼다. 열고 닫기는 개발 스크립트 common.allMenuOpen() 그대로.
-   - <aside class="side_menu"> 를 <div class="IT_m_menu"> 틀로 감싼 페이지에서만 적용된다.
+   - 헤더 틀 <div class="IT_m_header IT_m_menu"> 안에 있는 메뉴(<aside class="side_menu">)에만 적용된다.
    - 모든 선택자를 ".IT_m_menu .side_menu …" 로 시작해 개발자 CSS 보다 우선한다. (!important 없음)
    - 색 · 글자 크기 · 간격 · 모서리는 YDS 토큰(--ds-*)만 (토큰은 /resources/css/ds/yds.css : PC 와 같은 파일, YDS 컴포넌트 CSS 는 쓰지 않음), YDS 에 없는 치수(아이콘 크기, 줄 높이)만 숫자
-   - 메뉴 아이콘 images/yds/menu/*.svg 는 이 CSS 를 붙인 파일(module.css) 위치 기준
-     → /m/resources/css/images/yds/menu/ 에 올리거나, 다른 곳에 두면 주소를 그 위치로 바꾼다
+   - 아이콘 이미지는 imagesisa …/www_ybmit_com/mobile/ 에 올린 SVG (다른 도메인이라 mask 대신 background 로 표시, 색은 SVG 안에)
 
    2) 전체 메뉴
    ========================================================= */
@@ -56,7 +55,7 @@
   border: 0;
   border-radius: var(--ds-shape-sm);
 }
-/* 닫기 : 원본 X 선은 숨기고 X 아이콘 (images/yds/ui, 메뉴 아이콘과 같은 피그마 세트) */
+/* 닫기 : 원본 X 선은 숨기고 X 아이콘 (imagesisa mobile/ SVG, 메뉴 아이콘과 같은 피그마 세트) */
 .IT_m_menu .side_menu .side_top .btn_side_close {
   right: var(--ds-space-x1_5);
   width: 44px;
@@ -69,11 +68,9 @@
   margin: auto;
   width: 24px;
   height: 24px;
-  background: currentColor;
+  background: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/icon-close.svg) center / contain no-repeat; /* 색은 SVG 파일 안에 */
   border-radius: 0;
   transform: none;
-  -webkit-mask: url(images/yds/ui/icon-close.svg) center / contain no-repeat;
-  mask: url(images/yds/ui/icon-close.svg) center / contain no-repeat;
 }
 .IT_m_menu .side_menu .side_top .btn_side_close::after { display: none; }
 
@@ -90,8 +87,8 @@
   letter-spacing: normal;
   color: var(--ds-color-fg-neutral);
 }
-/* 메뉴 아이콘 : 원본 PNG 대신 images/yds/menu/*.svg (피그마 아이콘 세트 20 크기, 선 2)
-   SVG 를 마스크로 써서 색은 토큰으로 칠한다. Generative AI 는 세트에 없어 같은 방식으로 새로 그림 */
+/* 메뉴 아이콘 : 원본 PNG 대신 imagesisa mobile/menu-*.svg (피그마 아이콘 세트 20 크기, 선 2)
+   다른 도메인이라 background 로 표시, 색은 SVG 안에 fg-neutral-muted 값으로. Generative AI 는 세트에 없어 같은 방식으로 새로 그림 */
 .IT_m_menu .side_menu .side_content .all_service > li[class] > a { background: none; } /* [class] : 원본 li.menu_01 a 규칙보다 우선 */
 .IT_m_menu .side_menu .side_content .all_service > li > a::before {
   content: "";
@@ -100,21 +97,19 @@
   left: 0;
   width: 20px;
   height: 20px;
-  background: var(--ds-color-fg-neutral-muted);
-  -webkit-mask: var(--m-menu-icon) center / contain no-repeat;
-  mask: var(--m-menu-icon) center / contain no-repeat;
+  background: var(--m-menu-icon) center / contain no-repeat; /* 색은 SVG 파일 안에 (fg-neutral-muted 와 같은 값) */
 }
-.IT_m_menu .side_menu .side_content .all_service > li.menu_01 { --m-menu-icon: url(images/yds/menu/menu-home.svg); }   /* 홈 */
-.IT_m_menu .side_menu .side_content .all_service > li.menu_02 { --m-menu-icon: url(images/yds/menu/menu-apply.svg); }  /* 시험접수 */
-.IT_m_menu .side_menu .side_content .all_service > li.menu_11 { --m-menu-icon: url(images/yds/menu/menu-ai.svg); }     /* ★ Generative AI (새로 그림) */
-.IT_m_menu .side_menu .side_content .all_service > li.menu_03 { --m-menu-icon: url(images/yds/menu/menu-mos.svg); }    /* MOS */
-.IT_m_menu .side_menu .side_content .all_service > li.menu_05 { --m-menu-icon: url(images/yds/menu/menu-cos.svg); }    /* COS */
-.IT_m_menu .side_menu .side_content .all_service > li.menu_06 { --m-menu-icon: url(images/yds/menu/menu-cospro.svg); } /* COS Pro */
-.IT_m_menu .side_menu .side_content .all_service > li.menu_04 { --m-menu-icon: url(images/yds/menu/menu-data.svg); }   /* DATA */
-.IT_m_menu .side_menu .side_content .all_service > li.menu_07 { --m-menu-icon: url(images/yds/menu/menu-mypage.svg); } /* 마이페이지 */
-.IT_m_menu .side_menu .side_content .all_service > li.menu_10 { --m-menu-icon: url(images/yds/menu/menu-book.svg); }   /* 시험 교재 */
-.IT_m_menu .side_menu .side_content .all_service > li.menu_08 { --m-menu-icon: url(images/yds/menu/menu-event.svg); }  /* 이벤트 */
-.IT_m_menu .side_menu .side_content .all_service > li.menu_09 { --m-menu-icon: url(images/yds/menu/menu-notice.svg); } /* 공지사항 */
+.IT_m_menu .side_menu .side_content .all_service > li.menu_01 { --m-menu-icon: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/menu-home.svg); }   /* 홈 */
+.IT_m_menu .side_menu .side_content .all_service > li.menu_02 { --m-menu-icon: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/menu-apply.svg); }  /* 시험접수 */
+.IT_m_menu .side_menu .side_content .all_service > li.menu_11 { --m-menu-icon: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/menu-ai.svg); }     /* ★ Generative AI (새로 그림) */
+.IT_m_menu .side_menu .side_content .all_service > li.menu_03 { --m-menu-icon: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/menu-mos.svg); }    /* MOS */
+.IT_m_menu .side_menu .side_content .all_service > li.menu_05 { --m-menu-icon: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/menu-cos.svg); }    /* COS */
+.IT_m_menu .side_menu .side_content .all_service > li.menu_06 { --m-menu-icon: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/menu-cospro.svg); } /* COS Pro */
+.IT_m_menu .side_menu .side_content .all_service > li.menu_04 { --m-menu-icon: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/menu-data.svg); }   /* DATA */
+.IT_m_menu .side_menu .side_content .all_service > li.menu_07 { --m-menu-icon: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/menu-mypage.svg); } /* 마이페이지 */
+.IT_m_menu .side_menu .side_content .all_service > li.menu_10 { --m-menu-icon: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/menu-book.svg); }   /* 시험 교재 */
+.IT_m_menu .side_menu .side_content .all_service > li.menu_08 { --m-menu-icon: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/menu-event.svg); }  /* 이벤트 */
+.IT_m_menu .side_menu .side_content .all_service > li.menu_09 { --m-menu-icon: url(https://imagesisa.ybmsisa.com/platform/www_ybmit_com/mobile/menu-notice.svg); } /* 공지사항 */
 .IT_m_menu .side_menu .side_content .all_service > li > a:hover,
 .IT_m_menu .side_menu .side_content .all_service > li > a:focus-visible { font-weight: var(--ds-font-weight-bold); }
 
