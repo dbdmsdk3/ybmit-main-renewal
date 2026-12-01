@@ -10,7 +10,7 @@
      (container 맨 끝의 닫는 div(/mkt_popup_overlay)는 틀 밖에 그대로 둔다)
    - HTML 에서 바뀐 곳 : 생성형 AI 카드 추가, 시험명 글자 / 카드 순서 · 시험소개 숨김 · 로고 · 아이콘은 이 CSS 에서
    - 모든 선택자를 ".IT_m_main …" 로 시작해 개발자 CSS 보다 우선한다. (!important 없음)
-   - 색 · 글자 크기 · 간격 · 모서리는 YDS 토큰(--ds-*)만, YDS 에 없는 치수(로고 · 아이콘 크기, 선 굵기)만 숫자
+   - 색 · 글자 크기 · 간격 · 모서리는 YDS 토큰(--ds-*)만 (토큰은 /resources/css/ds/yds.css : PC 와 같은 파일, YDS 컴포넌트 CSS 는 쓰지 않음), YDS 에 없는 치수(로고 · 아이콘 크기, 선 굵기)만 숫자
    - 이미지 images/yds/… 는 이 CSS 를 붙인 파일(module.css) 위치 기준 → /m/resources/css/images/yds/ 에 올리거나 주소를 바꾼다
    - 모바일 먼저 → 768px 에서 여백 · 글자, 1280px 에서 시험 카드 5칸
 
@@ -21,6 +21,7 @@
 .IT_m_main {
   padding: calc(56px + var(--ds-space-x4)) 0 var(--ds-space-x6); /* 상단 바 높이 56 + 16 */
   background: var(--ds-color-bg-neutral);
+  font-family: var(--ds-font-family-base); /* YDS 글꼴 Pretendard (글꼴 파일은 head 의 Pretendard 줄에서) */
   word-break: keep-all;
 }
 .IT_m_main .box_bg { display: none; } /* 상단 배경 사진 : 새 디자인에서 쓰지 않음 */
@@ -195,7 +196,7 @@
   margin: -2px var(--ds-space-x2) 0 0;
   background: url(images/yds/m_icon04.svg) center / 20px 20px no-repeat;
 }
-/* 뒤 꺾쇠 : YDS chevron-right */
+/* 뒤 꺾쇠 : Chevron right 아이콘 (images/yds/ui, 메뉴 아이콘과 같은 피그마 세트) */
 .IT_m_main .main_notice p > a::after {
   content: "";
   position: absolute;
@@ -205,8 +206,8 @@
   height: 16px;
   margin-top: -8px;
   background: var(--ds-color-fg-neutral-subtle);
-  -webkit-mask: var(--ds-icon-chevron-right) center / contain no-repeat;
-  mask: var(--ds-icon-chevron-right) center / contain no-repeat;
+  -webkit-mask: url(images/yds/ui/icon-chevron-right.svg) center / contain no-repeat;
+  mask: url(images/yds/ui/icon-chevron-right.svg) center / contain no-repeat;
 }
 
 /* ---------- 8) 반응형 ---------- */

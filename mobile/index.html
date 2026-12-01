@@ -31,10 +31,12 @@
   </script>
 
   <!-- ▼ [서버 head 에 추가] YDS + 이 디자인 CSS : 기존 default.css 다음에 넣는다 ▼
-       (회사 적용 시 YDS 주소는 https://design.ybmnet.co.kr/yds/dist/ybm-ds.css 로) -->
-  <!-- [시안 확인용] YDS 공개 주소(luvms012-rgb.github.io/yds/dist, v1.2.0) 의 ybm-ds.css 와 글꼴을 고치지 않고 그대로 받아 둔 복사본.
-       서버에는 https://design.ybmnet.co.kr/yds/dist/ybm-ds.css 를 쓴다 -->
-  <link rel="stylesheet" href="preview-assets/yds/ybm-ds.css">
+       (YDS 는 토큰 파일만 : 컴포넌트 CSS ybm-ds.css 는 쓰지 않는다) -->
+  <!-- [시안 확인용] 서버 /resources/css/ds/yds.css (PC 와 같은 YDS 토큰 파일) 를 그대로 받아 둔 복사본.
+       서버 모바일 head 에는 <link rel="stylesheet" type="text/css" href="/resources/css/ds/yds.css" /> 한 줄 -->
+  <!-- [시안 확인용] Pretendard 글꼴 (서버 head 에는 PC 와 같은 jsdelivr 주소 한 줄. 여기는 그 CSS 와 쓰는 굵기 4개 글꼴 파일만 그대로 받아 둔 복사본) -->
+  <link rel="stylesheet" href="preview-assets/pretendard/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="preview-assets/ds/yds.css">
   <link rel="stylesheet" href="m-header.css">
   <link rel="stylesheet" href="m-menu.css">
   <link rel="stylesheet" href="m-main.css">
